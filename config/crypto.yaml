@@ -1,0 +1,16 @@
+source:
+  provider: alpha_vantage
+  function: DIGITAL_CURRENCY_DAILY
+  market: EUR
+
+target:
+  table: workspace.finanzen_prices.crypto_daily_closing_prices
+
+secrets:
+  scope: finance
+  key: alpha-vantage
+
+instruments:
+  - symbol: BTC
+    name: Bitcoin
+    active: true

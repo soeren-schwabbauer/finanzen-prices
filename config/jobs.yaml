@@ -9,3 +9,14 @@ jobs:
     max_retries: 0
     timeout_seconds: 600
     max_concurrent_runs: 1
+
+  crypto_daily_update:
+    name: Crypto_Daily_Update
+    notebook: notebooks/update_crypto_prices
+    schedule:
+      cron: "0 0 23 ? * *"
+      timezone: Europe/Vienna
+      enabled: true
+    max_retries: 0
+    timeout_seconds: 600
+    max_concurrent_runs: 1
